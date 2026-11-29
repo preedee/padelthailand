@@ -1,6 +1,6 @@
 # Padel Thailand: club index
 
-> 68 padel clubs in Thailand, one line each. Source: padelthailand.com club pages (see https://padelthailand.com/llms.txt). Court counts are as listed by the club or Google; walk times and prices are on each club page.
+> 67 padel clubs in Thailand, one line each. Source: padelthailand.com club pages (see https://padelthailand.com/llms.txt). Court counts are as listed by the club or Google; walk times and prices are on each club page.
 
 ## Bangkok
 - [Baan Padel](https://padelthailand.com/clubs/baan-padel/): Bangkok, Watthana; 7 courts (7 indoor); books via Playtomic
@@ -20,7 +20,6 @@
 - [RSC Ratchaphruek Sports Club](https://padelthailand.com/clubs/rsc-ratchaphruek-sports-club/): Bangkok, Taling Chan; 3 courts (3 covered); books via Playtomic
 - [Sterling Sport and Wellness (Sukhumvit 24)](https://padelthailand.com/clubs/sterling-sport-and-wellness-sukhumvit-24/): Bangkok, Khet Khlong Toei; 5 courts (5 indoor); no online booking link
 - [Sunshine Padel Club](https://padelthailand.com/clubs/sunshine-padel-club/): Bangkok, Khet Bang Na; 4 courts (2 covered, 2 outdoor); books via Playtomic
-- [the padel co. - Bangkok](https://padelthailand.com/clubs/the-padel-co-bangkok/): Bangkok, Khet Khlong Toei; 2 courts (2 indoor); books via Playtomic
 - [Top Padel Bangkok](https://padelthailand.com/clubs/top-padel-bangkok/): Bangkok, Khet Ratchathewi; 2 courts (2 outdoor); no online booking link
 - [Vita Padel Bangkok](https://padelthailand.com/clubs/vita-padel-bangkok/): Bangkok, Watthana; 3 courts (2 indoor, 1 outdoor); no online booking link
 
@@ -80,7 +79,7 @@
 ## Krabi & Lanta
 - [Highlands Padel](https://padelthailand.com/clubs/highlands-padel/): Krabi & Lanta, Amphoe Ko Lanta, Krabi; 1 court (1 covered); books via website
 - [Krabi Pickle & Padel](https://padelthailand.com/clubs/krabi-pickle-and-padel/): Krabi & Lanta, Muang, Krabi; court count not listed; no online booking link
-- [Loka Padel Club • Health Cafe](https://padelthailand.com/clubs/loka-padel-club-health-cafe/): Krabi & Lanta, Amphoe Ko Lanta, Krabi; court count not listed; no online booking link
+- [Loka Padel Club](https://padelthailand.com/clubs/loka-padel-club-health-cafe/): Krabi & Lanta, Amphoe Ko Lanta, Krabi; court count not listed; no online booking link
 - [Sabai Padel Krabi](https://padelthailand.com/clubs/sabai-padel-krabi/): Krabi & Lanta, Amphoe Mueang Krabi, Krabi; 4 courts (3 covered, 1 outdoor); no online booking link
 
 ## Koh Chang
